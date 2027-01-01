@@ -17,4 +17,8 @@
 
 ## 模板版本
 
-已同步 [project-template-lite 2026.12.31](https://github.com/wuhanichina/project-template-lite/commit/8659c45a306b62d33f9933ee4e0734120ea6fa8e)。临时 Git 工作区由创建者在任务完成、独有材料保存并核实远端提交后清理。 [归档工具](tools/README.md)和[多 AI 讨论](tools/discuss.md)按需使用。两个入口保留原脚本调用方式。
+已同步 [project-template-lite 2027.01.01](https://github.com/wuhanichina/project-template-lite/commit/e1f02f6aca4af992ecf66ddee8c3482c040429e8)。临时 Git 工作区由创建者在任务完成、独有材料保存并核实远端提交后清理。 [归档工具](tools/README.md)和[多 AI 讨论](tools/discuss.md)按需使用。两个入口保留原脚本调用方式。
+
+## 研究协作与复现
+
+[角色分工](AGENTS.md#000102-协作)与[四种交接](tools/discuss.md#四种交接)适用于本项目现有研究流程。按本项目的技术路线运行，在新批次记录输入版本、运行环境、参数、状态和结果路径。[数值图](docs/plotting.md)保留绘图数据与生成代码。

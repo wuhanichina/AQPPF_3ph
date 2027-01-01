@@ -4,3 +4,11 @@ tmp/
 *.asv
 *.log
 02_PAPER/*/config/author-profile.yaml
+
+.DS_Store
+/.local/peers/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
